@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Substitua pela URL final de produção caso use outro domínio
+Sitemap: https://saiipe.github.io/Portfolio-Tauan/sitemap.xml
