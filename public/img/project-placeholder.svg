@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="37%" stop-color="#111111"/><stop offset="89%" stop-color="#d90429"/></linearGradient></defs>
+  <rect width="900" height="400" fill="url(#g)"/>
+  <text x="450" y="215" font-family="DM Sans, Arial, sans-serif" font-size="44" fill="#fff" text-anchor="middle">&lt; print do projeto /&gt;</text>
+</svg>
