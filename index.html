@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Itauan Santos, Desenvolvedor Full Stack (Python/Django, C#/.NET, Java/Spring Boot, React e Angular) com experiência em APIs REST, DevOps e segurança de APIs.">
+    <meta name="author" content="Itauan Santos">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Itauan Santos · Portfólio Full Stack">
+    <meta property="og:description" content="Desenvolvedor Full Stack com experiência em Python (Django), C#/.NET, Java (Spring Boot), React, Angular, Docker, CI/CD e segurança de APIs.">
+    <meta property="og:image" content="img/portfolio.png">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>TWN</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="img/icon.svg">
+    <script>
+        // aplica o tema antes de desenhar a página, para não piscar branco
+        (function () {
+            let theme = null;
+            try { theme = localStorage.getItem("theme"); } catch (e) { }
+            if (!theme) theme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+            document.documentElement.dataset.theme = theme;
+            document.documentElement.classList.add("js");
+        })();
+    </script>
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="#inicio" class="logo">
+                <span class="logo-path">C:\Users\</span>TWN&gt; <span class="cursor">_</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li class="underline-animate"><a href="#sobre-mim" data-i18n="nav.sobre">Sobre</a></li>
+                <li class="underline-animate"><a href="#carreira" data-i18n="nav.carreira">Carreira</a></li>
+                <li class="underline-animate"><a href="#competencias" data-i18n="nav.competencias">Competências</a></li>
+                <li class="underline-animate"><a href="#projetos" data-i18n="nav.projetos">Projetos</a></li>
+                <li class="underline-animate"><a href="#contato" data-i18n="nav.contato">Contato</a></li>
+            </ul>
+            <div class="header-actions">
+                <div class="lang-switch">
+                    <button class="active" data-lang="pt" title="Português" aria-pressed="true">
+                        <img src="img/flag-br.svg" alt="Português">
+                    </button>
+                    <button data-lang="en" title="English" aria-pressed="false">
+                        <img src="img/flag-us.svg" alt="English">
+                    </button>
+                </div>
+                <button class="icon-button" id="themeToggle" title="Mudar tema" data-i18n-title="theme.title">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="icon-button menu-toggle" id="menuToggle" title="Menu" aria-expanded="false"
+                    aria-controls="navLinks">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-text">
+                <p class="terminal-line" id="typedLine">
+                    <span class="prompt">itauan@portfolio</span>:<span class="path">~</span>$
+                    <span id="typed"></span><span class="cursor">▋</span>
+                </p>
+
+                <!-- "saída" do cat: aparece depois que o comando termina de ser digitado -->
+                <div class="hero-output" id="heroOutput">
+                    <h1>Hello World!</h1>
+                    <h2>I'm <span class="gradient-text">Itauan,</span></h2>
+                    <p class="bio" data-i18n="hero.bio">Desenvolvedor Full Stack na FIEB, com experiência em Python (Django), C#/.NET
+                        e Java (Spring Boot) no back-end e React e Angular no front-end. Crio e consumo APIs REST, trabalho
+                        com bancos relacionais, Docker e CI/CD no dia a dia e tenho um diferencial em segurança de APIs,
+                        com residência em Pentest pela RNP.</p>
+                    <div>
+                        <a class="button-curriculo" href="Curriculo_Itauan_Santos%20(1).pdf" target="_blank" data-i18n="hero.cv">
+                            <i class="fa-solid fa-download"></i> VER CURRÍCULO
+                        </a>
+                    </div>
+                    <p class="terminal-line">
+                        <span class="prompt">itauan@portfolio</span>:<span class="path">~</span>$ <span class="cursor">▋</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="terminal-window neofetch">
+                    <div class="terminal-bar">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">itauan@portfolio: ~</span>
+                    </div>
+                    <div class="terminal-body">
+                        <p class="terminal-cmd"><span class="prompt">$</span> neofetch</p>
+                        <div class="fetch">
+<pre class="fetch-art" aria-hidden="true"> _____ __        __ _   _
+|_   _|\ \      / /| \ | |
+  | |   \ \ /\ / / |  \| |
+  | |    \ V  V /  | |\  |
+  |_|     \_/\_/   |_| \_|</pre>
+                            <ul class="fetch-info">
+                                <li class="fetch-user"><span>itauan</span>@<span>portfolio</span></li>
+                                <li class="fetch-sep">---------------</li>
+                                <li><span class="key" data-i18n="hero.fetchRole">Cargo:</span> <span data-i18n="hero.fetchRoleVal">Dev Junior Full Stack @ FIEB</span></li>
+                                <li><span class="key" data-i18n="hero.fetchHometown">Cidade natal:</span> Salvador, BA</li>
+                                <li><span class="key">Shell:</span> /bin/bash</li>
+                                <li><span class="key">Langs:</span> Python, Java, C#, SQL</li>
+                                <li><span class="key">Frameworks:</span> Django, Spring, .NET</li>
+                                <li><span class="key">DB:</span> PostgreSQL, MySQL, SQL Server</li>
+                                <li><span class="key">DevOps:</span> Docker, K8s, CI/CD</li>
+                                <li><span class="key" data-i18n="hero.fetchSec">Segurança:</span> OWASP API, Pentest</li>
+                                <li><span class="key">Uptime:</span> <span data-i18n="hero.fetchUptime">Formado em ADS</span></li>
+                                <li class="fetch-colors" aria-hidden="true">
+                                    <span style="background:#111111"></span><span style="background:#9b0320"></span><span
+                                        style="background:#d90429"></span><span style="background:#ff4d6d"></span><span
+                                        style="background:#a3a3a3"></span><span style="background:#f2f2f2"></span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="sobre-mim">
+            <p class="terminal-label"><span class="prompt">$</span> whoami</p>
+            <h1 class="section-title" data-i18n="profile.title">SOBRE <span class="gradient-text">MIM</span></h1>
+
+            <div class="terminal-window profile-window reveal">
+                <div class="terminal-bar">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="terminal-title">itauan@portfolio: ~</span>
+                </div>
+
+                <div class="terminal-tabs" role="tablist">
+                    <button class="tab active" role="tab" aria-selected="true" data-tab="tab-sobre">
+                        <i class="fa-solid fa-user"></i> <span data-i18n="profile.tabAbout">Sobre</span>
+                    </button>
+                    <button class="tab" role="tab" aria-selected="false" data-tab="tab-linguagens">
+                        <i class="fa-solid fa-language"></i> <span data-i18n="profile.tabLang">Linguagens</span>
+                    </button>
+                    <button class="tab" role="tab" aria-selected="false" data-tab="tab-interesses">
+                        <i class="fa-solid fa-heart"></i> <span data-i18n="profile.tabInterests">Interesses</span>
+                    </button>
+                    <button class="tab" role="tab" aria-selected="false" data-tab="tab-history">
+                        <i class="fa-solid fa-clock-rotate-left"></i> History
+                    </button>
+                </div>
+
+                <div class="terminal-body">
+                    <!-- Sobre -->
+                    <div class="tab-panel" id="tab-sobre" role="tabpanel">
+                        <p class="terminal-cmd"><span class="prompt">$</span> cat <span data-i18n="profile.aboutFile">sobre.txt</span></p>
+                        <p class="terminal-text" data-i18n="profile.aboutText">Sou desenvolvedor full stack e atuo na FIEB, onde
+                            desenvolvo e mantenho aplicações internas em Python (Django) e C#, crio e
+                            consumo APIs REST, escrevo consultas SQL e participo de pipelines de CI/CD e deploy. Tenho base
+                            em POO, estruturas de dados e boas práticas como SOLID e arquitetura em camadas. A residência em
+                            Pentest pela RNP me deu um olhar de segurança sobre as aplicações que construo.</p>
+                        <ul class="terminal-info">
+                            <li><span class="key" data-i18n="profile.keyName">nome:</span> <span>Itauan Santos de Jesus</span></li>
+                            <li><span class="key" data-i18n="profile.keyRole">cargo:</span> <span data-i18n="profile.valRole">Desenvolvedor Full Stack @ FIEB</span></li>
+                            <li><span class="key" data-i18n="profile.keyLocation">cidade natal:</span> <span>Salvador, BA, <span data-i18n="profile.valCountry">Brasil</span></span></li>
+                            <li><span class="key" data-i18n="profile.keyEducation">formação:</span> <span data-i18n="profile.valEducation">Formado em ADS (UCSAL)</span></li>
+                            <li><span class="key">certs:</span> <span>OWASP API Security Top 10 · Docker Essentials · Hackers do Bem (RNP) · Backend Java (Santander)</span></li>
+                            <li><span class="key">shell:</span> <span>/bin/bash</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Linguagens -->
+                    <div class="tab-panel" id="tab-linguagens" role="tabpanel" hidden>
+                        <p class="terminal-cmd"><span class="prompt">$</span> locale -a</p>
+                        <!-- TODO: confira o nível de inglês e a largura da barra -->
+                        <ul class="lang-list">
+                            <li>
+                                <div class="lang-head">
+                                    <img src="img/flag-br.svg" alt="">
+                                    <span data-i18n="profile.langPt">Português</span>
+                                    <span class="lang-level" data-i18n="profile.levelNative">Nativo</span>
+                                </div>
+                                <div class="lang-bar"><span style="width: 100%"></span></div>
+                            </li>
+                            <li>
+                                <div class="lang-head">
+                                    <img src="img/flag-us.svg" alt="">
+                                    <span data-i18n="profile.langEn">Inglês</span>
+                                    <span class="lang-level" data-i18n="profile.levelIntermediate">Intermediário</span>
+                                </div>
+                                <div class="lang-bar"><span style="width: 60%"></span></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Interesses -->
+                    <div class="tab-panel" id="tab-interesses" role="tabpanel" hidden>
+                        <p class="terminal-cmd"><span class="prompt">$</span> ls ~/<span data-i18n="profile.interestsDir">interesses</span></p>
+                        <ul class="interest-list">
+                            <li><i class="fa-solid fa-sitemap"></i> <span data-i18n="profile.int1">Arquitetura de software</span></li>
+                            <li><i class="fa-solid fa-user-secret"></i> <span data-i18n="profile.int2">Segurança e Pentest</span></li>
+                            <li><i class="fa-solid fa-bug"></i> <span data-i18n="profile.int3">Engenharia reversa e CVEs</span></li>
+                            <li><i class="fa-solid fa-plug"></i> <span data-i18n="profile.int4">APIs REST</span></li>
+                            <li><i class="fa-brands fa-docker"></i> <span data-i18n="profile.int5">DevOps e containers</span></li>
+                            <li><i class="fa-brands fa-linux"></i> <span data-i18n="profile.int6">Linux e terminal</span></li>
+                            <li><i class="fa-solid fa-diagram-project"></i> <span data-i18n="profile.int7">Engenharia de Software</span></li>
+                            <li><i class="fa-solid fa-microchip"></i> <span data-i18n="profile.int8">Tecnologia</span></li>
+                            <li><i class="fa-solid fa-film"></i> <span data-i18n="profile.int9">Filmes</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- History -->
+                    <div class="tab-panel" id="tab-history" role="tabpanel" hidden>
+                        <p class="terminal-cmd"><span class="prompt">$</span> history</p>
+                        <ul class="history-list">
+                            <li>
+                                <span class="hist-num">1</span>
+                                <span class="hist-year">2023</span>
+                                <div>
+                                    <h3>Backend Java · Santander Bootcamp</h3>
+                                    <p data-i18n="profile.hist1">Certificação em Backend Java pela Santander Open Academy.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="hist-num">2</span>
+                                <span class="hist-year">2024</span>
+                                <div>
+                                    <h3 data-i18n="profile.hist2Title">Formação em ADS · UCSAL</h3>
+                                    <p data-i18n="profile.hist2">Curso Superior de Tecnologia em Análise e Desenvolvimento de Sistemas na
+                                        Universidade Católica do Salvador, concluído em dez/2026.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="hist-num">3</span>
+                                <span class="hist-year">2024</span>
+                                <div>
+                                    <h3 data-i18n="profile.hist3Title">Estagiário de TI · FIEB</h3>
+                                    <p data-i18n="profile.hist3">Aplicações web e automações em Python usadas diariamente pela força de
+                                        trabalho da instituição, além de correção de bugs e novas funcionalidades.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="hist-num">4</span>
+                                <span class="hist-year">2025</span>
+                                <div>
+                                    <h3 data-i18n="profile.hist4Title">Residência em Cibersegurança (Pentest) · RNP</h3>
+                                    <p data-i18n="profile.hist4">Testes de invasão supervisionados em ambientes reais, com análise de
+                                        segurança de aplicações web e APIs usando a metodologia Black Box.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="hist-num">5</span>
+                                <span class="hist-year">2026</span>
+                                <div>
+                                    <h3 data-i18n="profile.hist5Title">Desenvolvedor Full Stack · FIEB</h3>
+                                    <p data-i18n="profile.hist5">Aplicações internas em Python (Django) e C#, APIs REST, SQL Server,
+                                        pipelines de CI/CD, Docker e Kubernetes.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="hist-num">6</span>
+                                <span class="hist-year">2026</span>
+                                <div>
+                                    <h3 data-i18n="profile.hist6Title">Nexus (TCC)</h3>
+                                    <p data-i18n="profile.hist6">Plataforma web com IA e validação humana, em desenvolvimento com Django e
+                                        Angular.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="carreira">
+            <p class="terminal-label"><span class="prompt">$</span> git log --graph ~/<span data-i18n="career.dir">carreira</span></p>
+            <h1 class="section-title" data-i18n="career.title">MINHA <span class="gradient-text">CARREIRA</span></h1>
+
+            <!-- cada experiência é um "commit"; o mais recente fica em cima -->
+            <ol class="timeline reveal">
+                <li class="timeline-item current reveal">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-card">
+                        <p class="timeline-commit"><span class="hash">a3f9c21</span> <span class="ref">(HEAD -&gt; main)</span></p>
+                        <div class="timeline-head">
+                            <div>
+                                <h3 data-i18n="career.job1Title">Desenvolvedor Júnior</h3>
+                                <p class="timeline-org">FIEB · <span data-i18n="career.fieb">Federação das Indústrias do Estado da Bahia</span></p>
+                            </div>
+                            <span class="timeline-date" data-i18n="career.job1Date">Abr/2026 até o momento</span>
+                        </div>
+                        <ul class="timeline-points">
+                            <li data-i18n="career.job1a">Desenvolvo e mantenho aplicações internas em Python (Django) e C#, criando e consumindo APIs REST.</li>
+                            <li data-i18n="career.job1b">Corrijo bugs, refatoro sistemas legados e implemento melhorias seguindo boas práticas e qualidade de código.</li>
+                            <li data-i18n="career.job1c">Escrevo consultas SQL para leitura e manipulação de dados no SQL Server.</li>
+                            <li data-i18n="career.job1d">Participo de pipelines de CI/CD, deploys e levantamento de requisitos junto às áreas de negócio.</li>
+                            <li data-i18n="career.job1e">Atuo com Docker, Kubernetes, Git/GitLab e ambientes Linux via terminal.</li>
+                        </ul>
+                        <ul class="timeline-tags">
+                            <li>Python</li>
+                            <li>Django</li>
+                            <li>C#</li>
+                            <li>SQL Server</li>
+                            <li>Docker</li>
+                            <li>Kubernetes</li>
+                            <li>CI/CD</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-card">
+                        <p class="timeline-commit"><span class="hash">7b2e4d8</span> <span class="ref">(rnp/residencia)</span></p>
+                        <div class="timeline-head">
+                            <div>
+                                <h3 data-i18n="career.job2Title">Residente em Cibersegurança (Pentest)</h3>
+                                <p class="timeline-org">RNP · <span data-i18n="career.rnp">Rede Nacional de Ensino e Pesquisa</span></p>
+                            </div>
+                            <span class="timeline-date" data-i18n="career.job2Date">Set/2025 a Fev/2026</span>
+                        </div>
+                        <ul class="timeline-points">
+                            <li data-i18n="career.job2a">Realizei testes de invasão supervisionados em ambientes reais, incluindo análise de segurança de aplicações web e APIs.</li>
+                            <li data-i18n="career.job2b">Identifiquei vulnerabilidades, coletei evidências técnicas e elaborei a documentação dos testes.</li>
+                            <li data-i18n="career.job2c">Apliquei a metodologia Black Box, desenvolvendo raciocínio analítico voltado à segurança ofensiva.</li>
+                        </ul>
+                        <ul class="timeline-tags">
+                            <li>Pentest</li>
+                            <li>OWASP API</li>
+                            <li>Black Box</li>
+                            <li>Red Team</li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="timeline-item reveal">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-card">
+                        <p class="timeline-commit"><span class="hash">c41d0e5</span> <span class="ref">(fieb/estagio)</span></p>
+                        <div class="timeline-head">
+                            <div>
+                                <h3 data-i18n="career.job3Title">Estagiário de TI</h3>
+                                <p class="timeline-org">FIEB · <span data-i18n="career.fieb2">Federação das Indústrias do Estado da Bahia</span></p>
+                            </div>
+                            <span class="timeline-date" data-i18n="career.job3Date">Ago/2024 a Mar/2026</span>
+                        </div>
+                        <ul class="timeline-points">
+                            <li data-i18n="career.job3a">Desenvolvi aplicações web e automações em Python usadas diariamente pela força de trabalho da instituição.</li>
+                            <li data-i18n="career.job3b">Corrigi bugs e implementei novas funcionalidades, contribuindo para a melhoria dos processos internos.</li>
+                            <li data-i18n="career.job3c">Desenvolvi comunicação, raciocínio lógico e resolução de problemas em ambiente corporativo real.</li>
+                        </ul>
+                        <ul class="timeline-tags">
+                            <li>Python</li>
+                            <li data-i18n="career.tagAutomation">Automação</li>
+                            <li>Web</li>
+                        </ul>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section class="section" id="competencias">
+            <h1 class="section-command"><span class="prompt">$</span> <span data-i18n="skills.cmd">ls -la ~/competencias</span><span class="cursor">▋</span></h1>
+            <div class="tech-groups">
+                <div class="tech-group reveal">
+                    <h3 class="tech-title"><span class="prompt">~/</span><span data-i18n="tech.langs">linguagens</span>/</h3>
+                    <ul class="icons-skills">
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/python/python-original.svg" alt="" width="44" height="44"></span>Python</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/java/java-original.svg" alt="" width="44" height="44"></span>Java</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/csharp/csharp-original.svg" alt="" width="44" height="44"></span>C#</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/javascript/javascript-original.svg" alt="" width="44" height="44"></span>JavaScript</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/bash/bash-original.svg" alt="" width="44" height="44"></span>Bash</li>
+                    </ul>
+                </div>
+                <div class="tech-group reveal">
+                    <h3 class="tech-title"><span class="prompt">~/</span>frameworks/</h3>
+                    <ul class="icons-skills">
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/django/django-plain.svg" alt="" width="44" height="44"></span>Django</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/spring/spring-original.svg" alt="" width="44" height="44"></span>Spring Boot</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/dotnetcore/dotnetcore-original.svg" alt="" width="44" height="44"></span>.NET</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/react/react-original.svg" alt="" width="44" height="44"></span>React</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/angularjs/angularjs-original.svg" alt="" width="44" height="44"></span>Angular</li>
+                    </ul>
+                </div>
+                <div class="tech-group reveal">
+                    <h3 class="tech-title"><span class="prompt">~/</span><span data-i18n="tech.db">banco-de-dados</span>/</h3>
+                    <ul class="icons-skills">
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="44" height="44"></span>PostgreSQL</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/mysql/mysql-original.svg" alt="" width="44" height="44"></span>MySQL</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="" width="44" height="44"></span>SQL Server</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/sqlite/sqlite-original.svg" alt="" width="44" height="44"></span>SQLite</li>
+                    </ul>
+                </div>
+                <div class="tech-group reveal">
+                    <h3 class="tech-title"><span class="prompt">~/</span><span data-i18n="tech.devops">devops</span>/</h3>
+                    <ul class="icons-skills">
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/docker/docker-original.svg" alt="" width="44" height="44"></span>Docker</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/kubernetes/kubernetes-plain.svg" alt="" width="44" height="44"></span>Kubernetes</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/git/git-original.svg" alt="" width="44" height="44"></span>Git</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/gitlab/gitlab-original.svg" alt="" width="44" height="44"></span>GitLab</li>
+                        <li><span class="tech-icon"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/linux/linux-original.svg" alt="" width="44" height="44"></span>Linux</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projetos">
+            <p class="terminal-label"><span class="prompt">$</span> <span data-i18n="projects.cmd">cd ~/projetos &amp;&amp; ls</span></p>
+            <h1 class="section-title" data-i18n="projects.title">PROJETOS</h1>
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <img src="img/nexus.png" alt="Nexus">
+                    <h3 data-i18n="projects.p1Title">Nexus (Trabalho de Conclusão de Curso)</h3>
+                    <p data-i18n="projects.p1">Plataforma web com IA e validação humana para apoiar levantamento de demanda, requisitos,
+                        prototipação e suporte técnico pós-entrega.</p>
+                    <ul class="project-tags">
+                        <li>Python</li>
+                        <li>Django</li>
+                        <li>APIs REST</li>
+                        <li>Angular</li>
+                        <li data-i18n="projects.tagAi">IA (Gemini)</li>
+                    </ul>
+                    <a class="button-repo" href="https://github.com/DanNves/nexus-ia" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i> GitHub Repo
+                    </a>
+                </div>
+                <div class="project-card reveal">
+                    <img src="img/portfolio.png" alt="Portfólio">
+                    <h3 data-i18n="projects.p2Title">Portfólio</h3>
+                    <p data-i18n="projects.p2">Este portfólio, inspirado no terminal Linux, com tema black/white, versão em português
+                        e inglês e navegação fluida para recrutadores e visitantes.</p>
+                    <ul class="project-tags">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>Vite</li>
+                    </ul>
+                    <!-- TODO: confira se o nome do repositório está certo -->
+                    <a class="button-repo" href="https://github.com/saiipe/Portfolio-Tauan" target="_blank">
+                        <i class="fa-brands fa-github"></i> GitHub Repo
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contato">
+            <p class="terminal-label"><span class="prompt">$</span> ./<span data-i18n="contact.cmd">contato</span>.sh</p>
+            <h1 class="section-title" data-i18n="contact.title">ENTRE EM <span class="gradient-text">CONTATO</span></h1>
+            <p class="contact-sub" data-i18n="contact.sub">Quer conversar sobre uma oportunidade, um projeto ou tecnologia?
+                Me chama em qualquer um destes canais.</p>
+
+            <div class="contact-cards">
+                <a class="contact-card reveal" href="mailto:itauandejesus@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span class="contact-name">E-mail</span>
+                    <span class="contact-handle">itauandejesus@gmail.com</span>
+                </a>
+                <a class="contact-card reveal" href="https://www.linkedin.com/in/itauan" target="_blank">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <span class="contact-name">LinkedIn</span>
+                    <span class="contact-handle">/in/itauan</span>
+                </a>
+                <a class="contact-card reveal" href="https://github.com/saiipe" target="_blank">
+                    <i class="fa-brands fa-github"></i>
+                    <span class="contact-name">GitHub</span>
+                    <span class="contact-handle">@saiipe</span>
+                </a>
+                <div class="contact-card reveal">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span class="contact-name" data-i18n="contact.location">Localização</span>
+                    <span class="contact-handle">Salvador, BA</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <p>© 2026 Itauan <span class="terminal-footer">· #!/bin/bash · exit 0</span></p>
+        <div class="footer-links">
+            <a href="mailto:itauandejesus@gmail.com" title="E-mail"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://github.com/saiipe" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/itauan" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </footer>
+
+    <button id="buttonTopo" title="Voltar ao topo" data-i18n-title="top.title">
+        <svg class="progress-ring" viewBox="0 0 58 58" aria-hidden="true">
+            <circle class="progress-ring-track" cx="29" cy="29" r="27" />
+            <circle class="progress-ring-bar" cx="29" cy="29" r="27" />
+        </svg>
+        <i class="fa-solid fa-angles-up topo-arrow"></i>
+        <span class="topo-tip">cd ~ <span class="topo-percent">0%</span></span>
+    </button>
+
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
