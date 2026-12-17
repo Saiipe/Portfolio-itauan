@@ -363,9 +363,9 @@ header nav {
 
 .hero {
     display: grid;
-    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr);
     align-items: center;
-    gap: 60px;
+    gap: 48px;
     min-height: 100vh;
     max-width: 1300px;
     margin: 0 auto;
@@ -382,15 +382,18 @@ header nav {
 }
 
 .hero h1 {
-    font-size: clamp(40px, 6vw, 64px);
-    font-weight: 500;
-    line-height: 1.1;
+    font-size: clamp(22px, 2.6vw, 32px);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--muted);
 }
 
 .hero h2 {
-    font-size: clamp(28px, 4vw, 42px);
-    font-weight: 500;
-    margin: 8px 0 20px;
+    font-size: clamp(44px, 6.2vw, 72px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    margin: 10px 0 32px;
 }
 
 .hero .bio {
@@ -431,6 +434,18 @@ header nav {
 
 .js .hero-output.done>*:nth-child(5) {
     transition-delay: 0.6s;
+}
+
+/* shell neofetch aparece após a digitação do cat */
+.js .hero-visual {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+    transition: opacity 0.6s ease 0.25s, transform 0.6s ease 0.25s;
+}
+
+.js .hero-visual.done {
+    opacity: 1;
+    transform: none;
 }
 
 .button-curriculo {
@@ -525,8 +540,17 @@ header nav {
 /* Neofetch */
 
 .neofetch {
-    max-width: 620px;
+    max-width: 720px;
     animation: floaty 6s ease-in-out infinite;
+}
+
+.neofetch .terminal-body {
+    padding: 34px 36px;
+}
+
+.neofetch .terminal-cmd {
+    font-size: 16px;
+    margin-bottom: 24px;
 }
 
 @keyframes floaty {
@@ -537,22 +561,21 @@ header nav {
 
 .fetch {
     display: flex;
-    align-items: flex-start;
-    gap: 24px;
+    align-items: center;
+    gap: 28px;
 }
 
 .fetch-art {
     flex-shrink: 0;
     font-family: inherit;
-    font-size: 12px;
-    line-height: 1.25;
+    font-size: 9.5px;
+    line-height: 1.18;
     font-weight: 700;
-    background: linear-gradient(180deg, #ffffff, #ff4d6d, #d90429, #ffffff);
-    background-size: auto 300%;
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    animation: art-shine 5s linear infinite;
+    color: #e01b3c;
+}
+
+.fetch-art .ub-w {
+    color: #ffffff;
 }
 
 @keyframes art-shine {
@@ -565,10 +588,10 @@ header nav {
     list-style: none;
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 6px;
     min-width: 0;
-    font-size: 13px;
-    line-height: 1.4;
+    font-size: 14.5px;
+    line-height: 1.5;
 }
 
 .fetch-info .key {
@@ -587,12 +610,12 @@ header nav {
 
 .fetch-colors {
     display: flex;
-    margin-top: 10px;
+    margin-top: 12px;
 }
 
 .fetch-colors span {
-    width: 22px;
-    height: 14px;
+    width: 26px;
+    height: 16px;
 }
 
 /* Seções */
@@ -1308,7 +1331,7 @@ footer {
     }
 
     .fetch-art {
-        font-size: 11px;
+        font-size: 7.5px;
     }
 
     .fetch-info {
@@ -1407,7 +1430,7 @@ footer {
     }
 
     .fetch-art {
-        font-size: 9px;
+        font-size: 6.5px;
     }
 }
 
@@ -1698,7 +1721,8 @@ button,
     }
 
     .js .reveal,
-    .js .hero-output>* {
+    .js .hero-output>*,
+    .js .hero-visual {
         opacity: 1;
         transform: none;
     }
