@@ -11,7 +11,6 @@ const translations = {
         "theme.title": "Change theme",
         "top.title": "Back to top",
 
-        "hero.bio": "Full Stack Developer at FIEB, with experience in Python (Django), C#/.NET and Java (Spring Boot) on the back-end and React and Angular on the front-end. I build and consume REST APIs, work with relational databases, Docker and CI/CD every day, and bring an edge in API security, with a Pentest residency at RNP.",
         "hero.cv": '<i class="fa-solid fa-download"></i> VIEW RESUME',
         "hero.fetchRole": "Role:",
         "hero.fetchRoleVal": "Junior Full Stack Dev @ FIEB",
@@ -48,7 +47,7 @@ const translations = {
         "profile.int9": "Movies",
         "profile.hist1": "Backend Java certification from Santander Open Academy.",
         "profile.hist2Title": "Degree in Systems Analysis · UCSAL",
-        "profile.hist2": "Technology degree in Systems Analysis and Development at Universidade Católica do Salvador, completed in Dec/2026.",
+        "profile.hist2": "Technology degree in Systems Analysis and Development at Universidade Católica do Salvador, graduated in December 2026.",
         "profile.hist3Title": "IT Intern · FIEB",
         "profile.hist3": "Web applications and Python automations used daily by the institution's workforce, plus bug fixes and new features.",
         "profile.hist4Title": "Cybersecurity Residency (Pentest) · RNP",
@@ -182,12 +181,14 @@ navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", ()
 const typed = document.getElementById("typed");
 const typedLine = document.getElementById("typedLine");
 const heroOutput = document.getElementById("heroOutput");
+const heroVisual = document.querySelector(".hero-visual");
 const command = "cat hello_world.txt";
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 function showOutput() {
     typedLine.classList.add("finished");
     heroOutput.classList.add("done");
+    if (heroVisual) heroVisual.classList.add("done");
 }
 
 if (reduceMotion) {
